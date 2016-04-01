@@ -1,3 +1,6 @@
-Bienvenidos a la wiki de Ingenieria II - grupo 15
+Bienvenidos a la wiki de Ingenieria II 2016 - grupo 15
 
-La documentación se encontrara en
+Miembros:
+-Acho Ariel Andres
+-Novak Luciano Ezequiel
+-Terceros Vargas Walter Adrian
