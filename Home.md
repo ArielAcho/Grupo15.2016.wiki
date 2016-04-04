@@ -1,1 +1,1 @@
-Welcome to the Grupo15.2016 wiki!
+Bienvenidos a la wiki del Grupo15.2016
