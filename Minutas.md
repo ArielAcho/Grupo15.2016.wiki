@@ -2,3 +2,7 @@
 - Creación del repositorio
 - Creación de la Wiki
 - Continuamos con el SRS
+
+06/04/2016 - 10:30hs-12:30hs
+
+- Boceto de Historias de Usuario
