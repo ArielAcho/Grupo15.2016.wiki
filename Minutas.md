@@ -1,4 +1,7 @@
-30/3/2016 - 9:30hs-13:00hs
+18/04/2016 - 16:30hs-17:00hs
+- DER
+
+30/03/2016 - 9:30hs-13:00hs
 - Creación del repositorio
 - Creación de la Wiki
 - Continuamos con el SRS
