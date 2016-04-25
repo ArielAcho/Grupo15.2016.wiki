@@ -12,5 +12,5 @@
 
 25/04/2016 - 10:30hs-11:30hs
 
--Correcciones al SRS
--Boceto del PGP
+* Correcciones al SRS
+* Boceto del PGP
