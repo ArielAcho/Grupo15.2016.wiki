@@ -9,3 +9,8 @@
 06/04/2016 - 10:30hs-12:30hs
 
 - Boceto de Historias de Usuario
+
+25/04/2016 - 10:30hs-11:30hs
+
+-Correcciones al SRS
+-Boceto del PGP
