@@ -14,3 +14,8 @@
 
 * Correcciones al SRS
 * Boceto del PGP
+
+16/05/2016 - 11:30hs-13:30hs
+
+*Plan de Gestión de Proyecto
+Anexo de Administración del Tratamiento de Riesgos
