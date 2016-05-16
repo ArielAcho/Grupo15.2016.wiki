@@ -11,3 +11,5 @@
 * [PGP](https://drive.google.com/file/d/0B_yTvwtyInHeN3JjN1BBbHk3Zm8/view?usp=sharing)
 
 * [DER corrección ](https://drive.google.com/open?id=0BwQSKb3jdrqSaHVDTTNaSG1ZSTA)
+
+* [Administracion del Tratamiento de Riesgos](https://drive.google.com/file/d/0B2hwQAf6fXECVVl2ZUNBc2c0ODg/view?usp=sharing)
