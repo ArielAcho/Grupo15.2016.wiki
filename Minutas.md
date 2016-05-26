@@ -24,4 +24,4 @@ Anexo de Administración del Tratamiento de Riesgos
 * Creacion de la Base de Datos
 
 24/05/2016 - 12:30hs-18:30
-* Reunion de Planificacion y Codificacion de las primeras 10 HU
+* Reunion de Planificacion y Codificacion de las primeras Historias de Usuario
