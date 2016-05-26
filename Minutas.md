@@ -19,3 +19,9 @@
 
 * Plan de Gestión de Proyecto
 Anexo de Administración del Tratamiento de Riesgos
+
+20/05/2016 - 14:30hs-17:00hs
+* Creacion de la Base de Datos
+
+24/05/2016 - 12:30hs-18:30
+* Reunion de Planificacion y Codificacion de las primeras 10 HU
