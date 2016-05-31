@@ -25,3 +25,9 @@ Anexo de Administración del Tratamiento de Riesgos
 
 24/05/2016 - 12:30hs-18:30
 * Reunion de Planificacion y Codificacion de las primeras Historias de Usuario
+
+30/05/2016 - 8:30hs-18:00 
+* Reunion de Planificacion y Codificacion de las Historias de Usuario
+
+31/05/2016 - 12:30hs-16:30 
+Continuando con la Planificacion y la Codificacion de las Historias de Usuario
