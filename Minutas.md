@@ -21,13 +21,13 @@
 Anexo de Administración del Tratamiento de Riesgos
 
 20/05/2016 - 14:30hs-17:00hs
-* Creacion de la Base de Datos
+* Creación de la Base de Datos
 
 24/05/2016 - 12:30hs-18:30
-* Reunion de Planificacion y Codificacion de las primeras Historias de Usuario
+* Reunión de Planificación y Codificación de las primeras Historias de Usuario
 
 30/05/2016 - 8:30hs-18:00 
-* Reunion de Planificacion y Codificacion de las Historias de Usuario
+* Reunión de Planificación y Codificación de las Historias de Usuario
 
 31/05/2016 - 12:30hs-16:30 
-Continuando con la Planificacion y la Codificacion de las Historias de Usuario
+Continuando con la Planificación y la Codificación de las Historias de Usuario
