@@ -30,7 +30,7 @@ Anexo de Administración del Tratamiento de Riesgos
 * Reunión de Planificación y Codificación de las Historias de Usuario
 
 31/05/2016 - 12:30hs-16:30 
-Continuando con la Planificación y la Codificación de las Historias de Usuario
+* Continuando con la Planificación y la Codificación de las Historias de Usuario
 
 3/06/2016 - 9:30hs-19:20 
-Finalizando la Codificación de las Historias de Usuario para el 1er Sprint
+* Finalizando la Codificación de las Historias de Usuario para el 1er Sprint
