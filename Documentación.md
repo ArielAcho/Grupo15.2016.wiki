@@ -15,7 +15,7 @@
 ---------------------------------------------------------------------
 
 * [PGP](https://drive.google.com/file/d/0B_yTvwtyInHeN3JjN1BBbHk3Zm8/view?usp=sharing)
-* [Corrección PGP](https://drive.google.com/open?id=0BwQSKb3jdrqSMjRYWVNNUk5EdzA)
+* [Corrección PGP](https://drive.google.com/open?id=0BwQSKb3jdrqST3doQlY0aG5wUUE)
 
 ---------------------------------------------------------------------
 
