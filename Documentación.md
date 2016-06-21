@@ -20,4 +20,6 @@
 ---------------------------------------------------------------------
 
 * [Administracion del Tratamiento de Riesgos](https://drive.google.com/file/d/0B2hwQAf6fXECVVl2ZUNBc2c0ODg/view?usp=sharing)
+* [Correccion Administracion del Tratamiento de Riesgos](https://drive.google.com/file/d/0BwQSKb3jdrqScTQ1VnNFRVhQczQ/view?usp=sharing)
 * [Diseño de interfaz](https://drive.google.com/open?id=0BwQSKb3jdrqSQk51SWNsSFN0T0k)
+* [Correccion Diseño de interfaz ](https://drive.google.com/file/d/0BwQSKb3jdrqSYUl6MzNKX05fTms/view?usp=sharing)
